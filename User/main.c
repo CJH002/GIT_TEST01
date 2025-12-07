@@ -21,10 +21,12 @@ int main(void)
 	/*若不设置GPIO引脚的电平，则在GPIO初始化为推挽输出后，指定引脚默认输出低电平*/
 //	GPIO_SetBits(GPIOC, GPIO_Pin_13);						//将PC13引脚设置为高电平
 	GPIO_ResetBits(GPIOC, GPIO_Pin_13);						//将PC13引脚设置为低电平
-	
+	GPIO_SetBits(GPIOC, GPIO_Pin_13);						//将PC13引脚设置为低电平
+		
 	while (1)
 	{
 		//第一次修改
 		//第二次修改
+		//第三次修改
 	}
 }
